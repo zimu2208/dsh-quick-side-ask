@@ -26,6 +26,7 @@ jobs:
       - name: Build npm-compatible release tarball
         shell: bash
         run: |
+          mkdir -p dist
           npm pack --pack-destination dist
           tarball="$(ls dist/dsh-quick-side-ask-*.tgz)"
           cp "$tarball" dist/dsh-quick-side-ask.tgz
