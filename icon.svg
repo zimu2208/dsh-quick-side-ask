@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="qsa-bubble" x1="6" y1="5" x2="29" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4294FF"/>
+      <stop offset="1" stop-color="#245ED3"/>
+    </linearGradient>
+  </defs>
+  <path d="M10 4.5h15.5A5.5 5.5 0 0 1 31 10v9.2a5.5 5.5 0 0 1-5.5 5.5h-6.1l-5.7 5.1c-1 .9-2.6.2-2.6-1.2v-3.9h-1.1A5.5 5.5 0 0 1 4.5 19.2V10A5.5 5.5 0 0 1 10 4.5Z" fill="url(#qsa-bubble)"/>
+  <path d="M14.5 11.25a3.9 3.9 0 1 1 5.8 3.35c-1.2.75-1.9 1.4-1.9 2.65" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="18.55" cy="21.15" r="1.65" fill="#fff"/>
+</svg>

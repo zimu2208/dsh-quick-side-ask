@@ -1,0 +1,5 @@
+# One composer button over the opt-in native side-conversation plugin.
+# Install @deepseek-ai/dsh-client-ui-sidechat@0.3.0-rc.2 first.
+- insert:
+    - id: quick-side-ask
+      name: 'dsh-quick-side-ask'

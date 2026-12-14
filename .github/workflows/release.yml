@@ -1,0 +1,42 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check JavaScript syntax
+        run: npm run check
+
+      - name: Build npm-compatible release tarball
+        shell: bash
+        run: |
+          npm pack --pack-destination dist
+          tarball="$(ls dist/dsh-quick-side-ask-*.tgz)"
+          cp "$tarball" dist/dsh-quick-side-ask.tgz
+          sha256sum dist/dsh-quick-side-ask.tgz > dist/dsh-quick-side-ask.tgz.sha256
+
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            dist/dsh-quick-side-ask.tgz \
+            dist/dsh-quick-side-ask.tgz.sha256 \
+            --title "${GITHUB_REF_NAME}" \
+            --generate-notes

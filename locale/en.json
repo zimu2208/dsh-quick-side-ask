@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quick side ask",
+    "description": "Adds a Quick ask button beside the main conversation composer. One click forks the current context into a native side conversation in the right sidebar, so a passing question adds no messages to the main conversation or its model context. Keep asking in the side thread; an unused side conversation is archived when its tab closes. After first use, the official component writes an invisible used-side-conversation index record to the source session; it is not sent to the model. Requires the official Side conversation component (@deepseek-ai/dsh-client-ui-sidechat)."
+  }
+}
